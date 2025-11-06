@@ -28,6 +28,7 @@ namespace NFCeValidator.Forms
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MainForm));
             this.lblTitulo = new System.Windows.Forms.Label();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
             this.btnSelecionarPasta = new System.Windows.Forms.Button();
@@ -59,6 +60,8 @@ namespace NFCeValidator.Forms
             this.lblDataInicial = new System.Windows.Forms.Label();
             this.txtNomeView = new System.Windows.Forms.TextBox();
             this.lblNomeView = new System.Windows.Forms.Label();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.panel1 = new System.Windows.Forms.Panel();
             this.groupBox1.SuspendLayout();
             this.groupBox2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvXML)).BeginInit();
@@ -67,13 +70,15 @@ namespace NFCeValidator.Forms
             this.groupBox3.SuspendLayout();
             this.groupBox6.SuspendLayout();
             this.groupBox4.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            this.panel1.SuspendLayout();
             this.SuspendLayout();
             // 
             // lblTitulo
             // 
             this.lblTitulo.AutoSize = true;
             this.lblTitulo.Font = new System.Drawing.Font("Microsoft Sans Serif", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblTitulo.Location = new System.Drawing.Point(12, 9);
+            this.lblTitulo.Location = new System.Drawing.Point(67, 9);
             this.lblTitulo.Name = "lblTitulo";
             this.lblTitulo.Size = new System.Drawing.Size(251, 24);
             this.lblTitulo.TabIndex = 0;
@@ -84,9 +89,9 @@ namespace NFCeValidator.Forms
             this.groupBox1.Controls.Add(this.btnSelecionarPasta);
             this.groupBox1.Controls.Add(this.txtCaminhoPasta);
             this.groupBox1.Controls.Add(this.lblCaminhoPasta);
-            this.groupBox1.Location = new System.Drawing.Point(12, 36);
+            this.groupBox1.Location = new System.Drawing.Point(12, 50);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Size = new System.Drawing.Size(1456, 80);
+            this.groupBox1.Size = new System.Drawing.Size(1456, 66);
             this.groupBox1.TabIndex = 1;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Seleção de Pasta";
@@ -103,6 +108,7 @@ namespace NFCeValidator.Forms
             // 
             // txtCaminhoPasta
             // 
+            this.txtCaminhoPasta.BackColor = System.Drawing.SystemColors.ControlLight;
             this.txtCaminhoPasta.Location = new System.Drawing.Point(16, 40);
             this.txtCaminhoPasta.Name = "txtCaminhoPasta";
             this.txtCaminhoPasta.ReadOnly = true;
@@ -120,8 +126,9 @@ namespace NFCeValidator.Forms
             // 
             // groupBox2
             // 
+            this.groupBox2.BackColor = System.Drawing.SystemColors.Control;
             this.groupBox2.Controls.Add(this.dgvXML);
-            this.groupBox2.Location = new System.Drawing.Point(12, 192);
+            this.groupBox2.Location = new System.Drawing.Point(6, 152);
             this.groupBox2.Name = "groupBox2";
             this.groupBox2.Size = new System.Drawing.Size(725, 350);
             this.groupBox2.TabIndex = 2;
@@ -140,8 +147,6 @@ namespace NFCeValidator.Forms
             this.dgvXML.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.dgvXML.Size = new System.Drawing.Size(719, 331);
             this.dgvXML.TabIndex = 0;
-            
-            
             // 
             // groupBox5
             // 
@@ -182,9 +187,10 @@ namespace NFCeValidator.Forms
             // 
             // groupBox3
             // 
+            this.groupBox3.BackColor = System.Drawing.SystemColors.Control;
             this.groupBox3.Controls.Add(this.lblValorTotal);
             this.groupBox3.Controls.Add(this.lblQuantidade);
-            this.groupBox3.Location = new System.Drawing.Point(12, 548);
+            this.groupBox3.Location = new System.Drawing.Point(6, 508);
             this.groupBox3.Name = "groupBox3";
             this.groupBox3.Size = new System.Drawing.Size(725, 60);
             this.groupBox3.TabIndex = 3;
@@ -195,6 +201,7 @@ namespace NFCeValidator.Forms
             // 
             this.lblValorTotal.AutoSize = true;
             this.lblValorTotal.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblValorTotal.ForeColor = System.Drawing.Color.Black;
             this.lblValorTotal.Location = new System.Drawing.Point(460, 25);
             this.lblValorTotal.Name = "lblValorTotal";
             this.lblValorTotal.Size = new System.Drawing.Size(155, 17);
@@ -205,6 +212,7 @@ namespace NFCeValidator.Forms
             // 
             this.lblQuantidade.AutoSize = true;
             this.lblQuantidade.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblQuantidade.ForeColor = System.Drawing.Color.Black;
             this.lblQuantidade.Location = new System.Drawing.Point(16, 25);
             this.lblQuantidade.Name = "lblQuantidade";
             this.lblQuantidade.Size = new System.Drawing.Size(181, 17);
@@ -388,11 +396,34 @@ namespace NFCeValidator.Forms
             this.lblNomeView.TabIndex = 0;
             this.lblNomeView.Text = "Nome da View:";
             // 
+            // pictureBox1
+            // 
+            this.pictureBox1.Image = global::NFCeValidator.Properties.Resources.icone_novo_2025_PNG;
+            this.pictureBox1.Location = new System.Drawing.Point(15, 0);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(55, 33);
+            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox1.TabIndex = 12;
+            this.pictureBox1.TabStop = false;
+            // 
+            // panel1
+            // 
+            this.panel1.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(202)))), ((int)(((byte)(21)))));
+            this.panel1.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.panel1.Controls.Add(this.groupBox3);
+            this.panel1.Controls.Add(this.groupBox2);
+            this.panel1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(179)))), ((int)(((byte)(0)))));
+            this.panel1.Location = new System.Drawing.Point(6, 36);
+            this.panel1.Name = "panel1";
+            this.panel1.Size = new System.Drawing.Size(1472, 622);
+            this.panel1.TabIndex = 13;
+            // 
             // MainForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1480, 661);
+            this.Controls.Add(this.pictureBox1);
             this.Controls.Add(this.groupBox6);
             this.Controls.Add(this.btnCarregarView);
             this.Controls.Add(this.groupBox5);
@@ -401,11 +432,11 @@ namespace NFCeValidator.Forms
             this.Controls.Add(this.btnLimpar);
             this.Controls.Add(this.btnConfigurar);
             this.Controls.Add(this.btnValidar);
-            this.Controls.Add(this.groupBox3);
-            this.Controls.Add(this.groupBox2);
             this.Controls.Add(this.groupBox1);
             this.Controls.Add(this.lblTitulo);
+            this.Controls.Add(this.panel1);
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.MaximizeBox = false;
             this.Name = "MainForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
@@ -422,6 +453,8 @@ namespace NFCeValidator.Forms
             this.groupBox6.PerformLayout();
             this.groupBox4.ResumeLayout(false);
             this.groupBox4.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            this.panel1.ResumeLayout(false);
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -460,5 +493,7 @@ namespace NFCeValidator.Forms
         private System.Windows.Forms.ComboBox cmbLoja;
         private System.Windows.Forms.Label label2;
         private System.Windows.Forms.ComboBox comboBox1;
+        private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.Panel panel1;
     }
 }
